@@ -1,7 +1,140 @@
 {
-  "generated": "2026-11-17T18:55:59.209Z",
-  "count": 813,
+  "generated": "2026-11-24T20:28:58.507Z",
+  "count": 814,
   "episodes": [
+    {
+      "id": 2000,
+      "date": "2026-11-22",
+      "host": "Zu From All Over",
+      "caption": "On this week's MRR Radio, Zu From All Over and Michael From The North Bay deliver an international simulcast from Portland Oregon and Montréal Québec! With the best Avant-Punk, Post-Metal, and Experimental to give a guided tour through La Ville des Saints and the MTL independent ",
+      "thumbnailUrl": "https://www.maximumrocknroll.com/wp-content/uploads/2026/11/ENDFORM_w_La_Dame_de_Feu-Live_on_August_15th_2026_in_Saint_Henri_Le_Sud_Ouest_Montreal_Quebec_for_the_2nd_edition_of_Fattal_Crust_Invasion-photo_by_V-1000x660.jpg",
+      "mp3Url": "https://media.blubrry.com/mrrradio/www.maximumrocknroll.com/wp-content/uploads/2026/11/mrrradio2000.mp3",
+      "durationSecs": 3645,
+      "trackCount": 15,
+      "localAudio": false,
+      "tracks": [
+        {
+          "id": 20000000,
+          "episodeId": 2000,
+          "artist": "THE NILS",
+          "title": "Truce",
+          "section": "Bonjour Hello Montréal!",
+          "trackIndex": 0
+        },
+        {
+          "id": 20000001,
+          "episodeId": 2000,
+          "artist": "CONFLIT MAJEUR",
+          "title": "Oublié",
+          "section": "Bonjour Hello Montréal!",
+          "trackIndex": 1
+        },
+        {
+          "id": 20000002,
+          "episodeId": 2000,
+          "artist": "SOFA",
+          "title": "Stress",
+          "section": "Tournez Votre Regard Vers les Constellations",
+          "trackIndex": 2
+        },
+        {
+          "id": 20000003,
+          "episodeId": 2000,
+          "artist": "CLUES",
+          "title": "Remember Severed Head",
+          "section": "Tournez Votre Regard Vers les Constellations",
+          "trackIndex": 3
+        },
+        {
+          "id": 20000004,
+          "episodeId": 2000,
+          "artist": "OUGHT",
+          "title": "Beautiful Blue Sky",
+          "section": "Tournez Votre Regard Vers les Constellations",
+          "trackIndex": 4
+        },
+        {
+          "id": 20000005,
+          "episodeId": 2000,
+          "artist": "ALBATROS",
+          "title": "René Angélil D'Orléans",
+          "section": "Hivers Rigoureux et Étés Magnifiques",
+          "trackIndex": 5
+        },
+        {
+          "id": 20000006,
+          "episodeId": 2000,
+          "artist": "ENDFORM",
+          "title": "Urgencies",
+          "section": "Hivers Rigoureux et Étés Magnifiques",
+          "trackIndex": 6
+        },
+        {
+          "id": 20000007,
+          "episodeId": 2000,
+          "artist": "YEARNING",
+          "title": "VII",
+          "section": "Hivers Rigoureux et Étés Magnifiques",
+          "trackIndex": 7
+        },
+        {
+          "id": 20000008,
+          "episodeId": 2000,
+          "artist": "FRACTURED",
+          "title": "The Valiant",
+          "section": "Hivers Rigoureux et Étés Magnifiques",
+          "trackIndex": 8
+        },
+        {
+          "id": 20000009,
+          "episodeId": 2000,
+          "artist": "DUPLAH POOTCH HANICHAN GASOLIIINE",
+          "title": "Baby Belle",
+          "section": "Beaux Cauchemars Colorés et Fantaisistes",
+          "trackIndex": 9
+        },
+        {
+          "id": 20000010,
+          "episodeId": 2000,
+          "artist": "JESUS HORSE",
+          "title": "Meat Locker",
+          "section": "Beaux Cauchemars Colorés et Fantaisistes",
+          "trackIndex": 10
+        },
+        {
+          "id": 20000011,
+          "episodeId": 2000,
+          "artist": "MANYMENTAL MISTAKES",
+          "title": "Quantum",
+          "section": "Beaux Cauchemars Colorés et Fantaisistes",
+          "trackIndex": 11
+        },
+        {
+          "id": 20000012,
+          "episodeId": 2000,
+          "artist": "FEVER VISIONS",
+          "title": "Hunger People",
+          "section": "Beaux Cauchemars Colorés et Fantaisistes",
+          "trackIndex": 12
+        },
+        {
+          "id": 20000013,
+          "episodeId": 2000,
+          "artist": "PRESSURE PIN",
+          "title": "A New Movie",
+          "section": "Vive le Montréal! Vive le Québec!",
+          "trackIndex": 13
+        },
+        {
+          "id": 20000014,
+          "episodeId": 2000,
+          "artist": "DUCHESS SAYS",
+          "title": "Tenen Non Neu",
+          "section": "Vive le Montréal! Vive le Québec!",
+          "trackIndex": 14
+        }
+      ]
+    },
     {
       "id": 1999,
       "date": "2026-11-15",
