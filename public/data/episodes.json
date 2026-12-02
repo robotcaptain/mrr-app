@@ -1,7 +1,19 @@
 {
-  "generated": "2026-11-24T20:28:58.507Z",
-  "count": 814,
+  "generated": "2026-12-02T07:31:58.497Z",
+  "count": 815,
   "episodes": [
+    {
+      "id": 2001,
+      "date": "2026-11-29",
+      "host": "",
+      "caption": "Join Seth on this week of MRR Radio as we attempt to sonically battle the colonialism and overconsumption of a passé holiday.Intro Track ALTERED BOYS -- The Nudge You're Not Gonna Spin Any Hardcore? BEHIND ENEMY LINES -- Self-Inflicted Extinction SOOKS -- Lithium Delirium MARIA T",
+      "thumbnailUrl": "https://www.maximumrocknroll.com/wp-content/uploads/2026/11/MRR-Radio-2001-500x500.jpg",
+      "mp3Url": "https://media.blubrry.com/mrrradio/www.maximumrocknroll.com/wp-content/uploads/2026/11/MRR-Radio-2001.mp3",
+      "durationSecs": 3311,
+      "trackCount": 0,
+      "localAudio": false,
+      "tracks": []
+    },
     {
       "id": 2000,
       "date": "2026-11-22",
