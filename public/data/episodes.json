@@ -1,7 +1,164 @@
 {
-  "generated": "2026-12-02T07:31:58.497Z",
-  "count": 815,
+  "generated": "2026-12-08T21:43:43.058Z",
+  "count": 816,
   "episodes": [
+    {
+      "id": 2002,
+      "date": "2026-12-06",
+      "host": "Erika Elizabeth",
+      "caption": "Leave your old life behind for this week's episode of MRR Radio with Erika Elizabeth.",
+      "thumbnailUrl": "https://www.maximumrocknroll.com/wp-content/uploads/2026/12/Fifth-Column-500x500.jpg",
+      "mp3Url": "https://media.blubrry.com/mrrradio/www.maximumrocknroll.com/wp-content/uploads/2026/11/MRR-Radio-2002-12_06_26.mp3",
+      "durationSecs": 3513,
+      "trackCount": 18,
+      "localAudio": false,
+      "tracks": [
+        {
+          "id": 20020000,
+          "episodeId": 2002,
+          "artist": "KIRSTY & THE HUSBANDS",
+          "title": "Sitting in a Disco",
+          "section": "Intro",
+          "trackIndex": 0
+        },
+        {
+          "id": 20020001,
+          "episodeId": 2002,
+          "artist": "FIFTH COLUMN",
+          "title": "To Sir With Hate",
+          "section": "Time to Make Up Your Mind",
+          "trackIndex": 1
+        },
+        {
+          "id": 20020002,
+          "episodeId": 2002,
+          "artist": "USCH",
+          "title": "Välj Dina Ord",
+          "section": "Time to Make Up Your Mind",
+          "trackIndex": 2
+        },
+        {
+          "id": 20020003,
+          "episodeId": 2002,
+          "artist": "OKRA",
+          "title": "Die Stadt",
+          "section": "Time to Make Up Your Mind",
+          "trackIndex": 3
+        },
+        {
+          "id": 20020004,
+          "episodeId": 2002,
+          "artist": "DE KIFT",
+          "title": "De Dag",
+          "section": "Time to Make Up Your Mind",
+          "trackIndex": 4
+        },
+        {
+          "id": 20020005,
+          "episodeId": 2002,
+          "artist": "CRNA ŽUČ",
+          "title": "Nova Jutra",
+          "section": "More Freedom / Less Worry",
+          "trackIndex": 5
+        },
+        {
+          "id": 20020006,
+          "episodeId": 2002,
+          "artist": "DELTA 5",
+          "title": "Now That You’ve Gone",
+          "section": "More Freedom / Less Worry",
+          "trackIndex": 6
+        },
+        {
+          "id": 20020007,
+          "episodeId": 2002,
+          "artist": "METAL BOYS",
+          "title": "Paranoia Carnival",
+          "section": "More Freedom / Less Worry",
+          "trackIndex": 7
+        },
+        {
+          "id": 20020008,
+          "episodeId": 2002,
+          "artist": "キャ→ (KYAH)",
+          "title": "Shan Shan",
+          "section": "More Freedom / Less Worry",
+          "trackIndex": 8
+        },
+        {
+          "id": 20020009,
+          "episodeId": 2002,
+          "artist": "KING TEARS MORTUARY",
+          "title": "Crash Report",
+          "section": "Watch It All Come Tumbling Down",
+          "trackIndex": 9
+        },
+        {
+          "id": 20020010,
+          "episodeId": 2002,
+          "artist": "KONTROLA W",
+          "title": "Ciągle w Ruchu",
+          "section": "Watch It All Come Tumbling Down",
+          "trackIndex": 10
+        },
+        {
+          "id": 20020011,
+          "episodeId": 2002,
+          "artist": "ELTI-FITS",
+          "title": "Letter Box",
+          "section": "Watch It All Come Tumbling Down",
+          "trackIndex": 11
+        },
+        {
+          "id": 20020012,
+          "episodeId": 2002,
+          "artist": "BERGTRAUM",
+          "title": "Almenrausch",
+          "section": "Watch It All Come Tumbling Down",
+          "trackIndex": 12
+        },
+        {
+          "id": 20020013,
+          "episodeId": 2002,
+          "artist": "UCR",
+          "title": "Longings",
+          "section": "Mixed-Up Dreams & Secondhand Charms",
+          "trackIndex": 13
+        },
+        {
+          "id": 20020014,
+          "episodeId": 2002,
+          "artist": "HUGGY BEAR",
+          "title": "Mystery Girl",
+          "section": "Mixed-Up Dreams & Secondhand Charms",
+          "trackIndex": 14
+        },
+        {
+          "id": 20020015,
+          "episodeId": 2002,
+          "artist": "FINE ART",
+          "title": "Nervous Ending",
+          "section": "Mixed-Up Dreams & Secondhand Charms",
+          "trackIndex": 15
+        },
+        {
+          "id": 20020016,
+          "episodeId": 2002,
+          "artist": "THE WET ONES",
+          "title": "The Dream of Love",
+          "section": "Mixed-Up Dreams & Secondhand Charms",
+          "trackIndex": 16
+        },
+        {
+          "id": 20020017,
+          "episodeId": 2002,
+          "artist": "BEE VAMP",
+          "title": "Valium Girls",
+          "section": "Outro",
+          "trackIndex": 17
+        }
+      ]
+    },
     {
       "id": 2001,
       "date": "2026-11-29",
