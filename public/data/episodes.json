@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-08T21:43:43.058Z",
-  "count": 816,
+  "generated": "2026-12-16T04:38:42.743Z",
+  "count": 817,
   "episodes": [
+    {
+      "id": 2003,
+      "date": "2026-12-13",
+      "host": "Eric",
+      "caption": "On this week's MRR Radio, Eric is back to sift through some of the best hardcore punk from 2026.Intro SPIRITUAL LAW -- Slander Me Ugly Truths PUBLIC ACID -- Country's Blood INVERTEBRATES -- Shock Control DRAÜMER -- Likbil EARLY GRAVE -- Early Grave Wave Of Evil KINETIC ORBITAL ST",
+      "thumbnailUrl": "https://www.maximumrocknroll.com/wp-content/uploads/2026/12/Nisemeno-1000x773.jpg",
+      "mp3Url": "https://media.blubrry.com/mrrradio/www.maximumrocknroll.com/wp-content/uploads/2026/12/MRR-RADIO-2003.mp3",
+      "durationSecs": 3510,
+      "trackCount": 0,
+      "localAudio": false,
+      "tracks": []
+    },
     {
       "id": 2002,
       "date": "2026-12-06",
