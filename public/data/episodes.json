@@ -1,7 +1,164 @@
 {
-  "generated": "2026-12-16T04:38:42.743Z",
-  "count": 817,
+  "generated": "2026-12-22T17:22:49.257Z",
+  "count": 818,
   "episodes": [
+    {
+      "id": 2004,
+      "date": "2026-12-20",
+      "host": "Cary",
+      "caption": "On this week's MRR Radio, Cary plays a very non-Christmas radio show.",
+      "thumbnailUrl": "https://www.maximumrocknroll.com/wp-content/uploads/2026/12/IMG_2520-500x656.jpeg",
+      "mp3Url": "https://media.blubrry.com/mrrradio/www.maximumrocknroll.com/wp-content/uploads/2026/12/mrrradio2004.mp3",
+      "durationSecs": 3479,
+      "trackCount": 18,
+      "localAudio": false,
+      "tracks": [
+        {
+          "id": 20040000,
+          "episodeId": 2004,
+          "artist": "TROOP TRANSPORT",
+          "title": "TACTICAL",
+          "section": "Opener",
+          "trackIndex": 0
+        },
+        {
+          "id": 20040001,
+          "episodeId": 2004,
+          "artist": "CHARLIE & THE LESBIANS",
+          "title": "Golden Boy",
+          "section": "No Snow",
+          "trackIndex": 1
+        },
+        {
+          "id": 20040002,
+          "episodeId": 2004,
+          "artist": "WEREWOLF JONES",
+          "title": "All Your Bleeding",
+          "section": "No Snow",
+          "trackIndex": 2
+        },
+        {
+          "id": 20040003,
+          "episodeId": 2004,
+          "artist": "JACKET BURNER",
+          "title": "Sofa King",
+          "section": "No Snow",
+          "trackIndex": 3
+        },
+        {
+          "id": 20040004,
+          "episodeId": 2004,
+          "artist": "DISTORTED",
+          "title": "W",
+          "section": "No Snow",
+          "trackIndex": 4
+        },
+        {
+          "id": 20040005,
+          "episodeId": 2004,
+          "artist": "FAT BRAIN",
+          "title": "I Don't Want To",
+          "section": "No Snow",
+          "trackIndex": 5
+        },
+        {
+          "id": 20040006,
+          "episodeId": 2004,
+          "artist": "COMPETITION",
+          "title": "Breaking Laughter",
+          "section": "No Candy",
+          "trackIndex": 6
+        },
+        {
+          "id": 20040007,
+          "episodeId": 2004,
+          "artist": "DROWNING LESSONS",
+          "title": "dyinginmysleep",
+          "section": "No Candy",
+          "trackIndex": 7
+        },
+        {
+          "id": 20040008,
+          "episodeId": 2004,
+          "artist": "FLAWLESS ISSUES",
+          "title": "I Just Wanna Go!",
+          "section": "No Candy",
+          "trackIndex": 8
+        },
+        {
+          "id": 20040009,
+          "episodeId": 2004,
+          "artist": "RICKY ALBECK",
+          "title": "Expensive Music",
+          "section": "No Candy",
+          "trackIndex": 9
+        },
+        {
+          "id": 20040010,
+          "episodeId": 2004,
+          "artist": "BAD MURAL",
+          "title": "So Long",
+          "section": "No Trees",
+          "trackIndex": 10
+        },
+        {
+          "id": 20040011,
+          "episodeId": 2004,
+          "artist": "VOLYNKA",
+          "title": "Caught Life",
+          "section": "No Trees",
+          "trackIndex": 11
+        },
+        {
+          "id": 20040012,
+          "episodeId": 2004,
+          "artist": "BIG KISS",
+          "title": "999-CUTS",
+          "section": "No Trees",
+          "trackIndex": 12
+        },
+        {
+          "id": 20040013,
+          "episodeId": 2004,
+          "artist": "BAD BANGS",
+          "title": "Total",
+          "section": "No Presents",
+          "trackIndex": 13
+        },
+        {
+          "id": 20040014,
+          "episodeId": 2004,
+          "artist": "WAR EYES",
+          "title": "Following The Rules",
+          "section": "No Presents",
+          "trackIndex": 14
+        },
+        {
+          "id": 20040015,
+          "episodeId": 2004,
+          "artist": "MIDS",
+          "title": "MISSION ACCOMPLISHED",
+          "section": "No Presents",
+          "trackIndex": 15
+        },
+        {
+          "id": 20040016,
+          "episodeId": 2004,
+          "artist": "KELLEY STOLTZ",
+          "title": "Plants (Revisited)",
+          "section": "No Presents",
+          "trackIndex": 16
+        },
+        {
+          "id": 20040017,
+          "episodeId": 2004,
+          "artist": "I LOVE UFO",
+          "title": "Like in the Movies",
+          "section": "Closer",
+          "trackIndex": 17
+        }
+      ]
+    },
     {
       "id": 2003,
       "date": "2026-12-13",
