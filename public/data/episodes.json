@@ -1,7 +1,220 @@
 {
-  "generated": "2026-12-22T17:22:49.257Z",
-  "count": 818,
+  "generated": "2026-12-29T17:42:22.880Z",
+  "count": 819,
   "episodes": [
+    {
+      "id": 2005,
+      "date": "2026-12-27",
+      "host": "",
+      "caption": "From the Archives: Merry Crassmas! Ruth and Tim play a bunch of new-at-the-time releases, plus a Crass interview from UK radio and live tracks from the legendary Zig Zag squat gig 3 days after the show happened in London. Originally aired December 21, 1982.",
+      "thumbnailUrl": "https://www.maximumrocknroll.com/wp-content/uploads/2026/10/zig-zag-squat-show-set-times-500x645.jpeg",
+      "mp3Url": "https://media.blubrry.com/mrrradio/www.maximumrocknroll.com/wp-content/uploads/2026/12/mrr-radio-76.mp3",
+      "durationSecs": 3526,
+      "trackCount": 25,
+      "localAudio": false,
+      "tracks": [
+        {
+          "id": 20050000,
+          "episodeId": 2005,
+          "artist": "SUBURBAN MUTILATION",
+          "title": "I Reject You",
+          "section": "",
+          "trackIndex": 0
+        },
+        {
+          "id": 20050001,
+          "episodeId": 2005,
+          "artist": "THE AFFLICTED",
+          "title": "Snuff Squad",
+          "section": "",
+          "trackIndex": 1
+        },
+        {
+          "id": 20050002,
+          "episodeId": 2005,
+          "artist": "PARIAH",
+          "title": "Up to Us",
+          "section": "",
+          "trackIndex": 2
+        },
+        {
+          "id": 20050003,
+          "episodeId": 2005,
+          "artist": "MINORITY",
+          "title": "Freedom (sounds horrible)",
+          "section": "",
+          "trackIndex": 3
+        },
+        {
+          "id": 20050004,
+          "episodeId": 2005,
+          "artist": "JIA",
+          "title": "Corporate Interest",
+          "section": "",
+          "trackIndex": 4
+        },
+        {
+          "id": 20050005,
+          "episodeId": 2005,
+          "artist": "TOXOPLASMA",
+          "title": "1981",
+          "section": "",
+          "trackIndex": 5
+        },
+        {
+          "id": 20050006,
+          "episodeId": 2005,
+          "artist": "DER KFC",
+          "title": "Das Klokind",
+          "section": "",
+          "trackIndex": 6
+        },
+        {
+          "id": 20050007,
+          "episodeId": 2005,
+          "artist": "RAZZIA",
+          "title": "B Alarm",
+          "section": "",
+          "trackIndex": 7
+        },
+        {
+          "id": 20050008,
+          "episodeId": 2005,
+          "artist": "THE SLUTS",
+          "title": "80er",
+          "section": "",
+          "trackIndex": 8
+        },
+        {
+          "id": 20050009,
+          "episodeId": 2005,
+          "artist": "CHAOS Z",
+          "title": "Für's \"Vaterland\"?",
+          "section": "",
+          "trackIndex": 9
+        },
+        {
+          "id": 20050010,
+          "episodeId": 2005,
+          "artist": "NEOS",
+          "title": "(Almost) Typical Obligatory Anti-Government Song",
+          "section": "",
+          "trackIndex": 10
+        },
+        {
+          "id": 20050011,
+          "episodeId": 2005,
+          "artist": "NEOS",
+          "title": "Ambitious (Bambino for You)",
+          "section": "",
+          "trackIndex": 11
+        },
+        {
+          "id": 20050012,
+          "episodeId": 2005,
+          "artist": "SUDDEN DEATH",
+          "title": "Border Blues",
+          "section": "",
+          "trackIndex": 12
+        },
+        {
+          "id": 20050013,
+          "episodeId": 2005,
+          "artist": "SUBURBAN MENACE",
+          "title": "What’s So Wrong",
+          "section": "",
+          "trackIndex": 13
+        },
+        {
+          "id": 20050014,
+          "episodeId": 2005,
+          "artist": "CRASS",
+          "title": "Bomb Plus Bomb Tape",
+          "section": "",
+          "trackIndex": 14
+        },
+        {
+          "id": 20050015,
+          "episodeId": 2005,
+          "artist": "FLUX OF PINK INDIANS",
+          "title": "Is There Anybody There? (live)",
+          "section": "",
+          "trackIndex": 15
+        },
+        {
+          "id": 20050016,
+          "episodeId": 2005,
+          "artist": "FACTION",
+          "title": "War Games",
+          "section": "",
+          "trackIndex": 16
+        },
+        {
+          "id": 20050017,
+          "episodeId": 2005,
+          "artist": "F TROOP",
+          "title": "Last Rites",
+          "section": "",
+          "trackIndex": 17
+        },
+        {
+          "id": 20050018,
+          "episodeId": 2005,
+          "artist": "OVERKILL",
+          "title": "Our War",
+          "section": "",
+          "trackIndex": 18
+        },
+        {
+          "id": 20050019,
+          "episodeId": 2005,
+          "artist": "MINUTEMEN",
+          "title": "Bob Dylan Wrote Propaganda Songs",
+          "section": "",
+          "trackIndex": 19
+        },
+        {
+          "id": 20050020,
+          "episodeId": 2005,
+          "artist": "SACCHARINE TRUST",
+          "title": "Christmas Cry",
+          "section": "",
+          "trackIndex": 20
+        },
+        {
+          "id": 20050021,
+          "episodeId": 2005,
+          "artist": "EXTERNAL MENACE",
+          "title": "External Menace",
+          "section": "",
+          "trackIndex": 21
+        },
+        {
+          "id": 20050022,
+          "episodeId": 2005,
+          "artist": "THE EXPELLED",
+          "title": "Government Policies",
+          "section": "",
+          "trackIndex": 22
+        },
+        {
+          "id": 20050023,
+          "episodeId": 2005,
+          "artist": "ONE WAY SYSTEM",
+          "title": "Jackie Was a Junkie",
+          "section": "",
+          "trackIndex": 23
+        },
+        {
+          "id": 20050024,
+          "episodeId": 2005,
+          "artist": "THE MASSACRE",
+          "title": "Italy",
+          "section": "",
+          "trackIndex": 24
+        }
+      ]
+    },
     {
       "id": 2004,
       "date": "2026-12-20",
